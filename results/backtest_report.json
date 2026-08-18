@@ -1,0 +1,81 @@
+{
+  "source": "yahoo-cache",
+  "cost_bps": 5.0,
+  "test_bars": 808,
+  "split": {
+    "train": 2454,
+    "val": 818,
+    "test": 819
+  },
+  "dqn_best_val_sharpe": 0.5631141919366703,
+  "strategies": {
+    "buy_and_hold": {
+      "roi": 0.4182,
+      "cagr": 0.1151,
+      "sharpe": 0.8826,
+      "sortino": 1.1556,
+      "max_drawdown": -0.1753,
+      "calmar": 0.6569,
+      "volatility": 0.1336,
+      "win_rate": 0.5569,
+      "n_trades": 1.0
+    },
+    "sma_crossover": {
+      "roi": 0.2647,
+      "cagr": 0.076,
+      "sharpe": 0.7475,
+      "sortino": 0.7788,
+      "max_drawdown": -0.1355,
+      "calmar": 0.561,
+      "volatility": 0.1055,
+      "win_rate": 0.5399,
+      "n_trades": 21.0
+    },
+    "arima_signal": {
+      "roi": -0.1022,
+      "cagr": -0.0331,
+      "sharpe": -0.5498,
+      "sortino": -0.3415,
+      "max_drawdown": -0.1384,
+      "calmar": -0.2389,
+      "volatility": 0.0581,
+      "win_rate": 0.3607,
+      "n_trades": 102.0
+    },
+    "lstm_signal": {
+      "roi": 0.013,
+      "cagr": 0.004,
+      "sharpe": 0.0911,
+      "sortino": 0.0698,
+      "max_drawdown": -0.1504,
+      "calmar": 0.0268,
+      "volatility": 0.0752,
+      "win_rate": 0.524,
+      "n_trades": 1.0
+    },
+    "dqn_agent": {
+      "roi": -0.2252,
+      "cagr": -0.0765,
+      "sharpe": -0.5367,
+      "sortino": -0.7219,
+      "max_drawdown": -0.2659,
+      "calmar": -0.2877,
+      "volatility": 0.132,
+      "win_rate": 0.4612,
+      "n_trades": 346.0
+    },
+    "dqn_long_only": {
+      "roi": 0.0281,
+      "cagr": 0.0087,
+      "sharpe": 0.1398,
+      "sortino": 0.1564,
+      "max_drawdown": -0.1586,
+      "calmar": 0.0548,
+      "volatility": 0.0923,
+      "win_rate": 0.3832,
+      "n_trades": 265.0
+    }
+  },
+  "dqn_long_only_best_val_sharpe": 0.5604209391470619,
+  "best_by_sharpe": "buy_and_hold"
+}
